@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "API + Frontend",
+    "Projects": [
+      {
+        "Path": "TradeSync.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "tradesync.client\\tradesync.client.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

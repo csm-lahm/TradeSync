@@ -1,3 +1,7 @@
 <Solution>
   <Project Path="TradeSync.csproj" />
+  <Project Path="tradesync.client/tradesync.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
 </Solution>

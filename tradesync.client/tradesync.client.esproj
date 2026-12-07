@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.7204101">
+  <PropertyGroup>
+    <!-- What Visual Studio runs when this project is started. -->
+    <StartupCommand>npm run dev</StartupCommand>
+    <!-- Don't run "npm run build" on every Visual Studio build; the dev server serves the source directly. -->
+    <ShouldRunBuildScript>false</ShouldRunBuildScript>
+    <BuildOutputFolder>$(MSBuildProjectDirectory)\dist</BuildOutputFolder>
+  </PropertyGroup>
+</Project>
